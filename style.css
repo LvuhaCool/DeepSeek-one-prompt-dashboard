@@ -1,0 +1,85 @@
+/* style.css – custom minimal tweaks, smooth surfaces */
+body {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+  background: #f4f6f9;
+}
+
+/* editor content area – nicer placeholder */
+#editorContent:empty:before {
+  content: "✨ start writing... use the toolbar for styles";
+  color: #aaa;
+  font-style: italic;
+  pointer-events: none;
+  display: block;
+}
+
+/* list group custom hover */
+.list-group-item {
+  cursor: pointer;
+  transition: all 0.1s ease;
+  border: none;
+  border-radius: 8px !important;
+  margin-bottom: 2px;
+  background: transparent;
+}
+.list-group-item:hover {
+  background: #f0f2f5;
+}
+.list-group-item.active {
+  background: #e3e6f0;
+  color: #1a1e2b;
+  border-left: 3px solid #6c757d;
+  font-weight: 500;
+}
+
+/* title input */
+#docTitleInput {
+  font-size: 1.6rem;
+  font-weight: 400;
+  background: transparent;
+}
+#docTitleInput:focus {
+  outline: none;
+  box-shadow: none;
+  border-bottom: 2px solid #0d6efd !important;
+}
+
+/* toolbar buttons */
+.btn-outline-secondary {
+  border-color: #dee2e6;
+  background: white;
+}
+.btn-outline-secondary:hover {
+  background: #f8f9fa;
+  border-color: #adb5bd;
+}
+
+/* scrollbar subtle (webkit) */
+.overflow-auto::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.overflow-auto::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 12px;
+}
+
+/* delete button inside list */
+.delete-doc {
+  opacity: 0.3;
+  transition: opacity 0.15s;
+  pointer-events: auto;
+}
+.delete-doc:hover {
+  opacity: 1;
+  color: #dc3545 !important;
+}
+.list-group-item:hover .delete-doc {
+  opacity: 0.8;
+}
+
+/* footer sticks thanks to vh flex */
+footer {
+  font-size: 0.8rem;
+  letter-spacing: 0.2px;
+}
